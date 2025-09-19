@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MindfulU Settings</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#19c3e6",
+            "background-light": "#f6f8f8",
+            "background-dark": "#111e21",
+            "card-light": "#ffffff",
+            "card-dark": "#1a2a2d",
+            "text-light": "#0e191b",
+            "text-dark": "#e1e3e3",
+            "text-secondary-light": "#4e8b97",
+            "text-secondary-dark": "#9cb3b8",
+            "border-light": "#e7f1f3",
+            "border-dark": "#2d3f43",
+            "danger": "#ef4444"
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "0.75rem",
+            "xl": "1rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+      'FILL' 0,
+      'wght' 400,
+      'GRAD' 0,
+      'opsz' 24
+    }
+  </style>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="flex flex-col min-h-screen">
+<main class="flex-grow flex items-center justify-center p-4 sm:p-6 lg:p-8">
+<div class="w-full max-w-2xl mx-auto">
+<h1 class="text-3xl font-bold text-text-light dark:text-text-dark mb-8">Settings</h1>
+<div class="space-y-4">
+<!-- Notifications -->
+<div class="bg-card-light dark:bg-card-dark rounded-lg p-4 flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="bg-primary/20 text-primary p-3 rounded-full">
+<span class="material-symbols-outlined">notifications</span>
+</div>
+<div>
+<h2 class="font-semibold text-text-light dark:text-text-dark">Notifications</h2>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark">On</p>
+</div>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-border-light peer-focus:outline-none rounded-full peer dark:bg-border-dark peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all dark:border-gray-600 peer-checked:bg-primary"></div>
+</label>
+</div>
+<!-- Language -->
+<div class="bg-card-light dark:bg-card-dark rounded-lg p-4 flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="bg-primary/20 text-primary p-3 rounded-full">
+<span class="material-symbols-outlined">language</span>
+</div>
+<div>
+<h2 class="font-semibold text-text-light dark:text-text-dark">Language Preference</h2>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark">English</p>
+</div>
+</div>
+<div class="relative">
+<select class="appearance-none bg-background-light dark:bg-background-dark border border-border-light dark:border-border-dark text-text-light dark:text-text-dark text-sm rounded-lg focus:ring-primary focus:border-primary block w-full p-2.5 pr-8">
+<option selected="">English</option>
+<option value="HI">Hindi</option>
+<option value="ES">Spanish</option>
+</select>
+<div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-2 text-text-secondary-light dark:text-text-secondary-dark">
+<span class="material-symbols-outlined text-sm">unfold_more</span>
+</div>
+</div>
+</div>
+<!-- Account Options -->
+<div class="bg-card-light dark:bg-card-dark rounded-lg">
+<a class="flex items-center justify-between p-4 border-b border-border-light dark:border-border-dark hover:bg-primary/10 transition-colors" href="change-password.html">
+<div class="flex items-center gap-4">
+<div class="bg-primary/20 text-primary p-3 rounded-full">
+<span class="material-symbols-outlined">lock_reset</span>
+</div>
+<h2 class="font-medium text-text-light dark:text-text-dark">Change Password</h2>
+</div>
+<span class="material-symbols-outlined text-text-secondary-light dark:text-text-secondary-dark">chevron_right</span>
+</a>
+<a class="flex items-center justify-between p-4 border-b border-border-light dark:border-border-dark hover:bg-primary/10 transition-colors" href="privacy.html">
+<div class="flex items-center gap-4">
+<div class="bg-primary/20 text-primary p-3 rounded-full">
+<span class="material-symbols-outlined">security</span>
+</div>
+<h2 class="font-medium text-text-light dark:text-text-dark">Privacy &amp; Security</h2>
+</div>
+<span class="material-symbols-outlined text-text-secondary-light dark:text-text-secondary-dark">chevron_right</span>
+</a>
+<a class="flex items-center justify-between p-4 hover:bg-primary/10 transition-colors" href="help.html">
+<div class="flex items-center gap-4">
+<div class="bg-primary/20 text-primary p-3 rounded-full">
+<span class="material-symbols-outlined">help</span>
+</div>
+<h2 class="font-medium text-text-light dark:text-text-dark">Help &amp; Support</h2>
+</div>
+<span class="material-symbols-outlined text-text-secondary-light dark:text-text-secondary-dark">chevron_right</span>
+</a>
+</div>
+<!-- About -->
+<div class="bg-card-light dark:bg-card-dark rounded-lg p-4 flex items-start gap-4">
+<div class="bg-primary/20 text-primary p-3 rounded-full mt-1">
+<span class="material-symbols-outlined">info</span>
+</div>
+<div>
+<h2 class="font-semibold text-text-light dark:text-text-dark">About MindfulU</h2>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark mt-1">App version 1.0.0. A platform for mindfulness and wellness.</p>
+</div>
+</div>
+<!-- Logout -->
+<div class="pt-4">
+<button class="w-full bg-danger text-white font-bold py-3 px-4 rounded-lg hover:bg-danger/90 transition-colors text-center" onclick="window.location.href='login_signup.html'">
+  Log Out
+</button>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

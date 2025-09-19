@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MindfulU - Appointment Booking</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#137fec",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101922",
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-800 dark:text-slate-200">
+<div class="flex flex-col min-h-screen">
+<header class="bg-background-light dark:bg-background-dark/80 backdrop-blur-sm sticky top-0 z-20 border-b border-slate-200 dark:border-slate-800">
+<nav class="container mx-auto px-4 lg:px-8 flex items-center justify-between h-16">
+<div class="flex items-center gap-3">
+<svg class="h-8 w-8 text-primary" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_6_319)">
+<path d="M8.57829 8.57829C5.52816 11.6284 3.451 15.5145 2.60947 19.7452C1.76794 23.9758 2.19984 28.361 3.85056 32.3462C5.50128 36.3314 8.29667 39.7376 11.8832 42.134C15.4698 44.5305 19.6865 45.8096 24 45.8096C28.3135 45.8096 32.5302 44.5305 36.1168 42.134C39.7033 39.7375 42.4987 36.3314 44.1494 32.3462C45.8002 28.361 46.2321 23.9758 45.3905 19.7452C44.549 15.5145 42.4718 11.6284 39.4217 8.57829L24 24L8.57829 8.57829Z" fill="currentColor"></path>
+</g>
+<defs>
+<clipPath id="clip0_6_319"><rect fill="white" height="48" width="48"></rect></clipPath>
+</defs>
+</svg>
+<h1 class="text-xl font-bold text-slate-900 dark:text-white">MindfulU</h1>
+</div>
+<div class="hidden md:flex items-center gap-6">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="student_dashboard.html">Home</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="resource_hub.html">Services</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="about.html">About</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="contact.html">Contact</a>
+</div>
+<div class="flex items-center gap-4">
+<a href="appointment_booking.html" class="hidden sm:block bg-primary text-white px-4 py-2 rounded-lg text-sm font-bold hover:bg-primary/90 transition-colors">
+            Book Appointment
+          </a>
+<a href="my_profile.html">
+<img alt="User Avatar" class="w-10 h-10 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGUMu_864HPYVWrhR91HXFVcimlU_2wL3iOpZ0up12H5_iIGf4aXYENDWEehC0ikNelsP9y9rsQjiiOp7Nnx6o6Lekz_DP_42DTCt8a3YwCHvk4Sy_LRw691vg2hRyYhb2hNUFML9VCV83qUmsj1dEZ2zeWxnbIQ3KtXPJyv4P1l88OjmPPEiN79iAIX3S8QrJDTetj23LU_UCvClqmHqt6qmmCty-iIj1X1E9Bfm26YBBQkJrWlzSz_iGJbaoptFWwkGR8Ln8RFHG"/>
+</a>
+</div>
+</nav>
+</header>
+<main class="flex-grow container mx-auto px-4 lg:px-8 py-8">
+<div class="flex flex-col lg:flex-row gap-12">
+<div class="w-full lg:w-2/3">
+<div class="mb-8">
+<h2 class="text-3xl font-bold text-slate-900 dark:text-white">Appointment Booking – Schedule Your Session</h2>
+<p class="text-slate-500 dark:text-slate-400 mt-1"><b>Monday, September 18, 2025</b></p>
+</div>
+<div class="bg-white dark:bg-background-dark rounded-lg p-6 shadow-sm border border-slate-200 dark:border-slate-800">
+<div class="flex items-center justify-between mb-4">
+<button class="p-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<h3 class="text-lg font-semibold text-slate-900 dark:text-white">September 2025</h3>
+<button class="p-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+<div class="grid grid-cols-7 gap-1 text-center text-sm">
+<div class="font-bold text-slate-500 dark:text-slate-400 py-2">S</div>
+<div class="font-bold text-slate-500 dark:text-slate-400 py-2">M</div>
+<div class="font-bold text-slate-500 dark:text-slate-400 py-2">T</div>
+<div class="font-bold text-slate-500 dark:text-slate-400 py-2">W</div>
+<div class="font-bold text-slate-500 dark:text-slate-400 py-2">T</div>
+<div class="font-bold text-slate-500 dark:text-slate-400 py-2">F</div>
+<div class="font-bold text-slate-500 dark:text-slate-400 py-2">S</div>
+<div class="text-slate-400 dark:text-slate-600 py-2 cursor-not-allowed">27</div>
+<div class="text-slate-400 dark:text-slate-600 py-2 cursor-not-allowed">28</div>
+<div class="text-slate-400 dark:text-slate-600 py-2 cursor-not-allowed">29</div>
+<div class="text-slate-400 dark:text-slate-600 py-2 cursor-not-allowed">30</div>
+<div class="text-slate-400 dark:text-slate-600 py-2 cursor-not-allowed">31</div>
+<button class="hover:bg-primary/10 rounded-full w-10 h-10 flex items-center justify-center mx-auto">1</button>
+<button class="hover:bg-primary/10 rounded-full w-10 h-10 flex items-center justify-center mx-auto">2</button>
+<button class="hover:bg-primary/10 rounded-full w-10 h-10 flex items-center justify-center mx-auto">3</button>
+<button class="hover:bg-primary/10 rounded-full w-10 h-10 flex items-center justify-center mx-auto">4</button>
+<button class="hover:bg-primary/10 rounded-full w-10 h-10 flex items-center justify-center mx-auto">5</button>
+<button class="hover:bg-primary/10 rounded-full w-10 h-10 flex items-center justify-center mx-auto">6</button>
+<button class="hover:bg-primary/10 rounded-full w-10 h-10 flex items-center justify-center mx-auto">7</button>
+<button class="hover:bg-primary/10 rounded-full w-10 h-10 flex items-center justify-center mx-auto">8</button>
+<button class="hover:bg-primary/10 rounded-full w-10 h-10 flex items-center justify-center mx-auto">9</button>
+<button class="hover:bg-primary/10 rounded-full w-10 h-10 flex items-center justify-center mx-auto">10</button>
+<button class="hover:bg-primary/10 rounded-full w-10 h-10 flex items-center justify-center mx-auto">11</button>
+<button class="hover:bg-primary/10 rounded-full w-10 h-10 flex items-center justify-center mx-auto">12</button>
+<button class="hover:bg-primary/10 rounded-full w-10 h-10 flex items-center justify-center mx-auto">13</button>
+<button class="hover:bg-primary/10 rounded-full w-10 h-10 flex items-center justify-center mx-auto">14</button>
+<button class="hover:bg-primary/10 rounded-full w-10 h-10 flex items-center justify-center mx-auto">15</button>
+<button class="hover:bg-primary/10 rounded-full w-10 h-10 flex items-center justify-center mx-auto">16</button>
+<button class="hover:bg-primary/10 rounded-full w-10 h-10 flex items-center justify-center mx-auto">17</button>
+<button class="bg-primary text-white rounded-full w-10 h-10 flex items-center justify-center mx-auto font-bold">18</button>
+<button class="hover:bg-primary/10 rounded-full w-10 h-10 flex items-center justify-center mx-auto">19</button>
+<button class="hover:bg-primary/10 rounded-full w-10 h-10 flex items-center justify-center mx-auto">20</button>
+<button class="hover:bg-primary/10 rounded-full w-10 h-10 flex items-center justify-center mx-auto">21</button>
+<button class="hover:bg-primary/10 rounded-full w-10 h-10 flex items-center justify-center mx-auto">22</button>
+<button class="hover:bg-primary/10 rounded-full w-10 h-10 flex items-center justify-center mx-auto">23</button>
+<button class="hover:bg-primary/10 rounded-full w-10 h-10 flex items-center justify-center mx-auto">24</button>
+<button class="hover:bg-primary/10 rounded-full w-10 h-10 flex items-center justify-center mx-auto">25</button>
+<button class="hover:bg-primary/10 rounded-full w-10 h-10 flex items-center justify-center mx-auto">26</button>
+<button class="hover:bg-primary/10 rounded-full w-10 h-10 flex items-center justify-center mx-auto">27</button>
+<button class="hover:bg-primary/10 rounded-full w-10 h-10 flex items-center justify-center mx-auto">28</button>
+<button class="hover:bg-primary/10 rounded-full w-10 h-10 flex items-center justify-center mx-auto">29</button>
+<button class="hover:bg-primary/10 rounded-full w-10 h-10 flex items-center justify-center mx-auto">30</button>
+</div>
+</div>
+</div>
+<div class="w-full lg:w-1/3">
+<div class="bg-white dark:bg-background-dark rounded-lg p-6 shadow-sm border border-slate-200 dark:border-slate-800">
+<h3 class="text-lg font-semibold text-slate-900 dark:text-white mb-4">Available Time Slots</h3>
+<div class="space-y-3">
+<label class="flex items-center justify-between p-3 rounded-lg border border-slate-200 dark:border-slate-800 has-[:checked]:bg-primary/10 has-[:checked]:border-primary cursor-pointer transition-colors" for="time-1000">
+<div class="flex items-center gap-4">
+<img alt="Dr. Emily Carter" class="w-10 h-10 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAoAv_ZTzpe3fscVu201NDTJ6IOSR1qKESIU8CcqzJSohoYRPQR9DndjZoI9rBh-yuVK5iBJ3bU6ZGF4YOZS1RINB4tvNuEwsIs1i5G2IN8oy_pi-qV3NpCxu0uVEWp2bTM7TG3M28zyyLOIcMcaHHokQW7F8hMaYnvu337yqqMn9sj1wIcWznY3Sn6zfMIlceoesrkOPsbI2v0MKS9PFksSqBxjQt9C5qbsbz4DngRoBBhSuGwJTMSQlUibgv21SGNav8irBWDMNWI"/>
+<div>
+<p class="font-semibold text-slate-800 dark:text-slate-200">10:00 AM</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">Dr. Emily Carter</p>
+</div>
+</div>
+<input class="h-4 w-4 text-primary focus:ring-primary border-slate-300 dark:border-slate-700 bg-slate-100 dark:bg-slate-900 checked:bg-primary" id="time-1000" name="time-slot" type="radio"/>
+</label>
+<div class="flex items-center justify-between p-3 rounded-lg bg-slate-100 dark:bg-slate-800/50 cursor-not-allowed opacity-60">
+<div class="flex items-center gap-4">
+<img alt="Dr. David Lee" class="w-10 h-10 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAB7X3TSEdiY8QDXzzyoe4wCAcYHVKZMd3LCH0X4ZShgh6CnDbj1fd93JP9jdM9Dc52cRW7Wox_bO41MTeRfiliZOxO_BOCeJJlo15KIGfg72XExvrt3B_BCeaVz0F5dQI981sF88P8eInQGbBneYnN9Gvcv856ua7HtUH3EF89pLrOgGDYluWQ95viy-tdXIpVNQ-gqHhEqBeZJLw4s1CxG6jgZTy8Ljd7Tn343oeIoKv1bM3KqAdx8jB3dPL4EaejadFySLRgKk0"/>
+<div>
+<p class="font-semibold text-slate-800 dark:text-slate-200">11:30 AM</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">Dr. David Lee</p>
+</div>
+</div>
+<span class="text-sm font-medium text-slate-500 dark:text-slate-400">Booked</span>
+</div>
+<label class="flex items-center justify-between p-3 rounded-lg border border-slate-200 dark:border-slate-800 has-[:checked]:bg-primary/10 has-[:checked]:border-primary cursor-pointer transition-colors" for="time-1400">
+<div class="flex items-center gap-4">
+<img alt="Dr. Emily Carter" class="w-10 h-10 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8aQRug5BKzNqSIM-Q7Z_RP1T4cwS_hsF6CgHqf0auk4fOusYG7L8yvYi-7TS4D57Sy-EAYJG4EXpYGFfxyZcBW8f0l6uWm5EqmV7GsFYAEFGFAGU4R4-wkJsIryT1Vx9fnu8xprBPSxTO7dALTdaURQwZIp4RTMYvGUKfbMhUpklos0kmUEUXKwzulb903q_iSJNSjNYPDxY9ZNnPIE-2lhsQ7UwYXNoG-CJ9fBy7rolA5dGz6day2pFGG8cbhAInVAtD5-tLG_QB"/>
+<div>
+<p class="font-semibold text-slate-800 dark:text-slate-200">2:00 PM</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">Dr. Emily Carter</p>
+</div>
+</div>
+<input class="h-4 w-4 text-primary focus:ring-primary border-slate-300 dark:border-slate-700 bg-slate-100 dark:bg-slate-900 checked:bg-primary" id="time-1400" name="time-slot" type="radio"/>
+</label>
+</div>
+<button onclick="bookAppointment(event)" class="w-full mt-6 bg-primary text-white py-3 rounded-lg text-sm font-bold hover:bg-primary/90 transition-colors disabled:bg-slate-300 dark:disabled:bg-slate-700 disabled:cursor-not-allowed">
+              Confirm Appointment
+</button>
+</div>
+</div>
+</div>
+<div class="mt-12">
+<h3 class="text-2xl font-bold text-slate-900 dark:text-white mb-4">Upcoming Appointments</h3>
+<div class="bg-white dark:bg-background-dark rounded-lg shadow-sm border border-slate-200 dark:border-slate-800">
+<ul class="divide-y divide-slate-200 dark:divide-slate-800">
+</ul>
+</div>
+</div>
+</main>
+</div>
+
+<script>
+    // ⚠️ MOCK ID: This should match the ID used in the 'protect' middleware in your server-side appointment.js route.
+    const MOCK_USER_ID = '60c72b1f9b3b9b0015b3b9b3'; 
+    const getToken = () => localStorage.getItem('mindfulu-token') || MOCK_USER_ID;
+    
+    // --- 1. Book an Appointment (POST) ---
+    async function bookAppointment(e) {
+        e.preventDefault(); 
+        
+        const selectedRadio = document.querySelector('input[name="time-slot"]:checked');
+        
+        // Mocked date capture: Since there's no dynamic date picker, we use the date displayed on the page.
+        const mockDate = "September 18, 2025"; 
+
+        if (!selectedRadio) {
+            return alert("Please select a time slot.");
+        }
+
+        const timeSlotElement = selectedRadio.closest('label').querySelector('.font-semibold');
+        const counselorElement = selectedRadio.closest('label').querySelector('.text-sm');
+
+        const appointmentData = {
+            date: mockDate, 
+            timeSlot: timeSlotElement.textContent.trim(),
+            // Remove "Dr. " from the string before sending
+            counselorName: counselorElement.textContent.trim().replace('Dr. ', '') 
+        };
+
+        try {
+            const response = await fetch('/api/appointments', {
+                method: 'POST',
+                headers: { 
+                    'Content-Type': 'application/json',
+                    'Authorization': `Bearer ${getToken()}` // Auth header
+                },
+                body: JSON.stringify(appointmentData)
+            });
+
+            if (response.status === 201) {
+                alert("Appointment successfully booked!");
+                // Reload the upcoming list to show the new appointment
+                loadUpcomingAppointments(); 
+            } else {
+                const errorData = await response.json();
+                alert("Booking failed: " + (errorData.message || 'Please try again.'));
+            }
+        } catch (error) {
+            console.error('Error booking appointment:', error);
+            alert('Could not connect to the booking service.');
+        }
+    }
+
+    // --- 2. Dynamically Load Upcoming Appointments (GET) ---
+    async function loadUpcomingAppointments() {
+        const upcomingList = document.querySelector('.divide-y.divide-slate-200'); 
+        if (!upcomingList) return;
+
+        upcomingList.innerHTML = ''; // Clear the existing hardcoded list items
+
+        try {
+            const response = await fetch('/api/appointments/upcoming', {
+                method: 'GET',
+                headers: { 'Authorization': `Bearer ${getToken()}` } // Auth header
+            });
+
+            if (response.ok) {
+                const appointments = await response.json();
+                
+                if (appointments.length === 0) {
+                    upcomingList.innerHTML = '<li class="p-4 text-center text-slate-500">No upcoming appointments.</li>';
+                    return;
+                }
+
+                appointments.forEach(appt => {
+                    const dateObj = new Date(appt.date);
+                    const formattedDate = dateObj.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
+                    
+                    const listItem = `
+                        <li class="p-4 flex items-center justify-between">
+                            <div class="flex items-center gap-4">
+                                <div class="bg-primary/10 text-primary p-3 rounded-full">
+                                    <span class="material-symbols-outlined">calendar_month</span>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-slate-800 dark:text-slate-200">${formattedDate}, ${appt.timeSlot}</p>
+                                    <p class="text-sm text-slate-500 dark:text-slate-400">With Dr. ${appt.counselorName}</p>
+                                </div>
+                            </div>
+                            <span class="text-sm font-medium text-green-600 dark:text-green-400">${appt.status}</span>
+                        </li>
+                    `;
+                    upcomingList.insertAdjacentHTML('beforeend', listItem);
+                });
+            }
+        } catch (error) {
+            console.error("Failed to load appointments:", error);
+        }
+    }
+    
+    // Load appointments when the page finishes loading
+    document.addEventListener('DOMContentLoaded', loadUpcomingAppointments);
+</script>
+</body>
+</html>

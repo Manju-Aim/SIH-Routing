@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MindfulU Chat - Immersive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"/>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script>
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "primary": "#137fec",
+                "background-light": "#f6f7f8",
+                "background-dark": "#101922",
+              },
+              fontFamily: {
+                "display": ["Inter"]
+              },
+              borderRadius: {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+              },
+            },
+          },
+        }
+      </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="flex h-screen">
+    <!-- Collapsed Sidebar -->
+    <div class="w-20 bg-white dark:bg-background-dark/50 border-r border-gray-200 dark:border-gray-700 flex flex-col items-center justify-between py-6">
+        <div class="flex flex-col items-center gap-3">
+            <div class="w-10 h-10 bg-primary/20 rounded-full flex items-center justify-center">
+                <svg class="h-6 w-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+                </svg>
+            </div>
+            <a href="mindfulu_peer_community.html">
+                <button class="p-2 text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary">
+                    <span class="material-symbols-outlined text-3xl">history</span>
+                </button>
+            </a>
+            <a href="mindfulu_settings.html">
+                <button class="p-2 text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary">
+                    <span class="material-symbols-outlined text-3xl">settings</span>
+                </button>
+            </a>
+        </div>
+        <div class="flex flex-col items-center gap-3">
+            <a href="my_profile.html">
+                <img alt="User Avatar" class="w-10 h-10 rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQdSZlT0soyMOhzzHe9SPqBFn36qF9pOLy3GCELjWvQpf4nUtd97twFbJ0pAFrDlQI8ciYXOsIotw4ViJqaKHU1mxDKAJ_CnqYPjRzyUyxpxftzlqcSTEmzPu9dsR8P8maX1gZFlGoMYa26IaFS5uTL0ZyV3xjX75Mz8nYneZPyWchKCSdqK5V3oF6z7CE-J0QscWYFMgHeg11ibmlpOYl5-hFJiYeCM6iLkzMzyv9ONcn4Em5lGn18gWcE4E26XMCSbHclX-kTpM"/>
+            </a>
+        </div>
+    </div>
+
+    <!-- Main Chat Area -->
+    <div class="flex-1 flex flex-col">
+        <div class="flex-1 p-6 md:p-10 overflow-y-auto">
+            <div class="max-w-3xl mx-auto">
+                <div class="text-center mb-12">
+                    <div class="inline-block relative">
+                        <img alt="Sparkle Icon" class="w-16 h-16 opacity-20 absolute -top-4 -left-12" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyE0Nhdr8XXhRorKtbnpSD5eaHP4bGxXJEhWn29kG4xzSgkHClvxM6PSSFpNyCe2IBVz-WkLqOOXPHzajLykiWQL712_6bjgNlN5QgkrSVAhg0yKk2tEAiLRHHXpyuhHtGotEv9CHV1suAt54g1TnoepZYbRV_YNGuQk-r00BuvwIl98buxwCR81Z0ttUw8EyPRHywpkrNFcKPV2xBgRCJYJDJom1SVUfIhfpz04s6-Rjy534bAwVM-d7K49-z5RqIwW1d-tMRQUA"/>
+                        <h2 class="text-2xl md:text-3xl font-bold text-gray-900 dark:text-white">
+                            Hey Sarah, this is your personal chatbot.
+                        </h2>
+                    </div>
+                    <p class="text-gray-600 dark:text-gray-300 mt-2 text-lg">Tell me, how are you feeling right now?</p>
+                </div>
+                <div class="space-y-8">
+                    <div class="flex items-start gap-4">
+                        <div class="w-10 h-10 rounded-full bg-primary/20 flex-shrink-0 flex items-center justify-center">
+                            <svg class="h-6 w-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <p class="font-semibold text-gray-800 dark:text-gray-200 mb-1">MindfulU Bot</p>
+                            <div class="bg-white dark:bg-background-dark/60 p-4 rounded-lg rounded-tl-none max-w-xl">
+                                <p class="text-gray-700 dark:text-gray-300">Hello! I'm here to listen. How are you feeling today?</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4 justify-end">
+                        <div class="text-right">
+                            <p class="font-semibold text-gray-800 dark:text-gray-200 mb-1">Sarah</p>
+                            <div class="bg-primary text-white p-4 rounded-lg rounded-tr-none max-w-xl">
+                                <p>I'm feeling a bit overwhelmed with work and personal life.</p>
+                            </div>
+                        </div>
+                        <img alt="Sarah's Avatar" class="w-10 h-10 rounded-full flex-shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBm_87q9rVMXohgxSoIKJscIYylQDQ-RSiKcqmk9m-f8NFcTLmfJL_pYtZRkWOx1Y9keZVevgjMRgIcfDGWaA18Dl6WELJoy4FyN5Nqwkdl3fhJLWkKIw7a7MkATpNyUthJhKSAhZ9t4bv8zrTdqpfb4ZzovwZUf5cWpeLYvZJcCQpSBoL1uSmVmI5sMzlZ_Fb3B8D1K7USRwENET0EF8vQnSAzmduyJG5qn7ExAc0VPB8sGVucGfOJ7Pw9Tk_WI6P2Fa5yXiBg2UU"/>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div class="w-10 h-10 rounded-full bg-primary/20 flex-shrink-0 flex items-center justify-center">
+                            <svg class="h-6 w-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <p class="font-semibold text-gray-800 dark:text-gray-200 mb-1">MindfulU Bot</p>
+                            <div class="bg-white dark:bg-background-dark/60 p-4 rounded-lg rounded-tl-none max-w-xl">
+                                <p class="text-gray-700 dark:text-gray-300">I understand. It's common to feel overwhelmed. Let's explore some strategies to manage this. Would you like to start with a quick breathing exercise or discuss what's causing the overwhelm?</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="border-t border-gray-200 dark:border-gray-700 p-4">
+            <div class="max-w-3xl mx-auto">
+                <div class="flex items-center gap-3 bg-white dark:bg-background-dark/60 rounded-lg p-2">
+                    <input class="flex-1 bg-transparent border-none focus:ring-0 text-gray-800 dark:text-gray-200 placeholder-gray-500 dark:placeholder-gray-400" placeholder="Type your message..." type="text"/>
+                    <button class="p-2 text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary">
+                        <span class="material-symbols-outlined">
+                            sentiment_satisfied
+                        </span>
+                    </button>
+                    <button class="bg-primary text-white px-6 py-2.5 rounded-lg font-semibold hover:bg-primary/90 transition-colors">
+                        Send
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>

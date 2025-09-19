@@ -1,0 +1,17 @@
+{
+  "name": "mindfulu-backend",
+  "version": "1.0.0",
+  "description": "Backend for MindfulU student wellness app",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "mongoose": "^8.4.1",
+    "dotenv": "^16.4.5",
+    "cors": "^2.8.5",
+    "nodemon": "^3.1.0"
+  }
+}

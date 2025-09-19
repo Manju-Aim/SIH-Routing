@@ -1,0 +1,96 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>MindfulU</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+    <script>
+        tailwind.config = {
+        darkMode: "class",
+        theme: {
+            extend: {
+            colors: {
+                "primary": "#137fec",
+                "background-light": "#f6f7f8",
+                "background-dark": "#101922",
+                "foreground-light": "#111827",
+                "foreground-dark": "#f9fafb",
+                "subtle-light": "#6b7280",
+                "subtle-dark": "#9ca3af",
+                "border-light": "#e5e7eb",
+                "border-dark": "#374151"
+            },
+            fontFamily: {
+                "display": ["Manrope", "sans-serif"]
+            },
+            borderRadius: {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+            },
+            },
+        },
+        }
+    </script>
+    <style>
+        .custom-select-arrow {
+        background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e");
+        background-position: right 0.5rem center;
+        background-repeat: no-repeat;
+        background-size: 1.5em 1.5em;
+        padding-right: 2.5rem;
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        appearance: none;
+        }
+    </style>
+    </head>
+    <body class="bg-background-light dark:bg-background-dark font-display">
+    <div class="flex flex-col items-center justify-center min-h-screen p-4">
+        <div class="w-full max-w-md text-center">
+        <h1 class="text-5xl font-extrabold text-foreground-light dark:text-foreground-dark mb-4">MindfulU</h1>
+        <p class="text-lg text-subtle-light dark:text-subtle-dark mb-8">Your journey to mental wellness starts here.</p>
+
+        <!-- Institution Select -->
+        <div class="relative w-full mb-6 text-left">
+            <label class="sr-only" for="institution-select">Select your institution</label>
+            <div class="relative">
+            <span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-subtle-light dark:text-subtle-dark">
+                search
+            </span>
+            <select id="institution-select" class="w-full h-14 pl-10 pr-12 rounded-lg border border-border-light dark:border-border-dark bg-background-light dark:bg-background-dark text-foreground-light dark:text-foreground-dark focus:ring-2 focus:ring-primary focus:border-primary custom-select-arrow">
+                <option value="" selected disabled>Select your institution</option>
+                <option value="example">University of Example</option>
+                <option value="design">College of Design</option>
+                <option value="tech">Institute of Technology</option>
+            </select>
+            </div>
+        </div>
+
+        <!-- Button -->
+        <button id="get-started-btn" 
+            class="w-full bg-primary text-white font-bold py-4 px-4 rounded-lg hover:bg-primary/90 focus:outline-none focus:ring-4 focus:ring-primary/30 transition-all duration-300">
+            Get Started
+        </button>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById("get-started-btn").addEventListener("click", function () {
+        const institution = document.getElementById("institution-select").value;
+        if (institution) {
+            // Redirect if institution selected
+            window.location.href = "login_signup.html";
+        } else {
+            alert("Please select your institution before continuing.");
+        }
+        });
+    </script>
+    </body>
+    </html>

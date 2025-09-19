@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>MindfulU - My Profile</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#138aec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101a22",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        .password-toggle .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+    <div class="flex flex-col min-h-screen">
+        <main class="flex-grow flex items-center justify-center p-4 sm:p-6 lg:p-8">
+            <div class="w-full max-w-6xl mx-auto">
+                <h1 class="text-3xl sm:text-4xl font-bold text-primary mb-8 text-center">My Profile</h1>
+                <div class="bg-white dark:bg-background-dark/50 shadow-sm rounded-xl p-6 sm:p-8 flex flex-col lg:flex-row gap-8">
+
+                    <!-- Left Column: Profile Picture and Basic Info -->
+                    <div class="lg:w-1/3 flex flex-col items-center text-center lg:text-left">
+                        <div class="relative mb-6">
+                            <div class="w-32 h-32 sm:w-40 sm:h-40 rounded-full bg-primary/20 dark:bg-primary/30 flex items-center justify-center text-primary font-bold text-5xl sm:text-6xl">
+                                SC
+                            </div>
+                        </div>
+                        <div class="flex-grow">
+                            <h2 class="text-3xl font-bold text-black dark:text-white mb-2">Sophia Carter</h2>
+                            <p class="text-lg text-gray-500 dark:text-gray-400 mb-1">Institution of Technology</p>
+                            <p class="text-lg text-gray-500 dark:text-gray-400">Computer Science, Year 3</p>
+                        </div>
+                        <button onclick="window.location.href='mindfulu_settings.html'" class="mt-8 px-6 py-2 bg-primary/10 dark:bg-primary/20 text-primary font-semibold rounded-lg hover:bg-primary/20 dark:hover:bg-primary/30 transition-colors w-full sm:w-auto">
+                            Edit Profile
+                        </button>
+                    </div>
+
+                    <!-- Right Column: Detailed Information and Actions -->
+                    <div class="lg:w-2/3">
+                        <div class="space-y-4 mb-8">
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-x-4 gap-y-1 items-center border-b border-gray-200 dark:border-gray-700 pb-4">
+                                <label class="font-semibold text-gray-600 dark:text-gray-300">Full Name</label>
+                                <p class="sm:col-span-2 text-gray-800 dark:text-gray-100">Sophia Carter</p>
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-x-4 gap-y-1 items-center border-b border-gray-200 dark:border-gray-700 pb-4">
+                                <label class="font-semibold text-gray-600 dark:text-gray-300">Institution</label>
+                                <p class="sm:col-span-2 text-gray-800 dark:text-gray-100">Institution of Technology</p>
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-x-4 gap-y-1 items-center border-b border-gray-200 dark:border-gray-700 pb-4">
+                                <label class="font-semibold text-gray-600 dark:text-gray-300">Course</label>
+                                <p class="sm:col-span-2 text-gray-800 dark:text-gray-100">Computer Science</p>
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-x-4 gap-y-1 items-center border-b border-gray-200 dark:border-gray-700 pb-4">
+                                <label class="font-semibold text-gray-600 dark:text-gray-300">Year of Study</label>
+                                <p class="sm:col-span-2 text-gray-800 dark:text-gray-100">Year 3</p>
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-x-4 gap-y-1 items-center">
+                                <label class="font-semibold text-gray-600 dark:text-gray-300">Password</label>
+                                <div class="sm:col-span-2 flex items-center justify-between">
+                                    <p class="text-gray-800 dark:text-gray-100 tracking-widest">••••••••</p>
+                                    <button class="password-toggle text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors">
+                                        <span class="material-symbols-outlined">visibility</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Actions -->
+                        <div class="flex flex-col sm:flex-row gap-4 mt-8">
+                            <button onclick="window.location.href='student_dashboard.html'" class="w-full px-6 py-3 bg-primary text-white font-bold rounded-lg hover:opacity-90 transition-opacity">
+                                Save Changes
+                            </button>
+                            <button onclick="window.location.href='login_signup.html'" class="w-full px-6 py-3 bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-gray-200 font-bold rounded-lg hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors">
+                                Log Out
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
+<script>
+    // ⚠️ MOCK ID: This must match the ID used in the 'protect' middleware in your profile.js route.
+    const MOCK_USER_ID = '60c72b1f9b3b9b0015b3b9b3'; 
+
+    // Helper to get auth token
+    const getToken = () => localStorage.getItem('mindfulu-token') || MOCK_USER_ID;
+
+    // --- 2a. Fetch and Display Profile Data ---
+    async function loadProfileData() {
+        try {
+            const response = await fetch('/api/users/profile', {
+                 method: 'GET',
+                 // Send the token for authentication
+                 headers: { 'Authorization': `Bearer ${getToken()}` } 
+            });
+
+            if (response.ok) {
+                const userData = await response.json();
+                
+                // --- Update hardcoded elements with fetched data ---
+                document.querySelector('.text-3xl.font-bold').textContent = userData.fullName || "N/A";
+                
+                // Assign unique IDs to the static P tags in your HTML for proper updating
+                // e.g., document.getElementById('institution-display').textContent = userData.institution;
+                // Since you haven't assigned IDs, we'll log for now:
+                console.log("Profile Data Fetched:", userData);
+                
+            } else {
+                console.error("Failed to fetch profile data. Status:", response.status);
+            }
+        } catch (e) {
+            console.error("Error loading profile:", e);
+        }
+    }
+    
+    // --- 2b. Save Profile Changes ---
+    async function saveProfileChanges(e) {
+        // Prevent hardcoded redirect
+        e.preventDefault(); 
+        
+        // --- Collect Data (Placeholder: assuming fields are editable) ---
+        const updatedData = {
+            // Replace these static values with values from actual input fields
+            fullName: "Sophia Carter Updated", 
+            institution: "Institution of Technology", 
+            course: "Computer Science",
+            yearOfStudy: 3
+        };
+
+        try {
+            const response = await fetch('/api/users/profile', {
+                method: 'PUT',
+                headers: { 
+                    'Content-Type': 'application/json',
+                    'Authorization': `Bearer ${getToken()}`
+                },
+                body: JSON.stringify(updatedData)
+            });
+
+            if (response.ok) {
+                alert("Profile updated successfully!");
+                // Redirect after successful update
+                window.location.href = 'student_dashboard.html';
+            } else {
+                alert("Failed to save changes. Please check server logs.");
+            }
+        } catch (error) {
+            console.error('Error saving profile:', error);
+        }
+    }
+
+    // Assign the save function to the "Save Changes" button
+    document.addEventListener('DOMContentLoaded', () => {
+        // Find the "Save Changes" button and update its click handler
+        const saveButton = document.querySelector('.bg-primary.text-white[onclick*="student_dashboard.html"]');
+        if (saveButton) {
+            // Overwrite the hardcoded redirect with the API call
+            saveButton.onclick = saveProfileChanges; 
+        }
+        
+        // Load data when the page loads
+        loadProfileData();
+    });
+</script></script>

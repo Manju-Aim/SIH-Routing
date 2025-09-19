@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MindfulU - Resource Hub</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13a4ec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101c22",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .icon-sticker {
+            position: absolute;
+            width: 60px;
+            height: 60px;
+            color: #13a4ec;
+            opacity: 0.1;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="relative min-h-screen">
+<span class="material-symbols-outlined icon-sticker top-24 left-10 transform -rotate-12">spa</span>
+<span class="material-symbols-outlined icon-sticker top-1/3 right-12 transform rotate-6">psychology</span>
+<span class="material-symbols-outlined icon-sticker bottom-1/4 left-16 transform rotate-3">self_improvement</span>
+<span class="material-symbols-outlined icon-sticker bottom-10 right-20 transform -rotate-6">eco</span>
+<header class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm border-b border-gray-200 dark:border-gray-800">
+<nav class="container mx-auto px-6 lg:px-8 py-4 flex justify-between items-center">
+<div class="flex items-center gap-3">
+<svg class="h-8 w-8 text-primary" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_6_319)">
+<path d="M8.57829 8.57829C5.52816 11.6284 3.451 15.5145 2.60947 19.7452C1.76794 23.9758 2.19984 28.361 3.85056 32.3462C5.50128 36.3314 8.29667 39.7376 11.8832 42.134C15.4698 44.5305 19.6865 45.8096 24 45.8096C28.3135 45.8096 32.5302 44.5305 36.1168 42.134C39.7033 39.7375 42.4987 36.3314 44.1494 32.3462C45.8002 28.361 46.2321 23.9758 45.3905 19.7452C44.549 15.5145 42.4718 11.6284 39.4217 8.57829L24 24L8.57829 8.57829Z" fill="currentColor"></path>
+</g>
+<defs><clipPath id="clip0_6_319"><rect fill="white" height="48" width="48"></rect></clipPath></defs>
+</svg>
+<h1 class="text-xl font-bold text-gray-900 dark:text-white">MindfulU</h1>
+</div>
+</nav>
+</header>
+<main class="container mx-auto px-6 lg:px-8 py-16 lg:py-24">
+<section class="mb-20">
+<div class="flex items-center gap-4 mb-8">
+<span class="material-symbols-outlined text-primary text-4xl">headphones</span>
+<h3 class="text-3xl font-bold text-gray-900 dark:text-white">Podcasts</h3>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="bg-white dark:bg-background-dark/50 rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow duration-300 border border-gray-200 dark:border-gray-800 flex flex-col">
+<div class="h-48 bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBgs18Dg7ldaxbLTvcelJcIWamJVzzjjQ69KFft7nndKUGQzRGczm2Ktl0DuZNp-Jvx3cU-03-AFEe6tj_AvRtyyI88aH8xD-uuIeyVycZ74Lvh6OJqKr9Ps1T_y8n8CGXSfHVk3e272zMrHUQIGX0-iSQNliwvN39E8x_ti6yUlmlL1rza4MGKsnyK607jPT2OLZBbr6aSns4GXYQyBSi8oZPdYS90DlvSKgQ4x7VI_YxY3kD3Q1jMzp-x5KOhAU_LVHYNzmBPTCo");'></div>
+<div class="p-6 flex-grow flex flex-col">
+<h4 class="font-bold text-lg text-gray-900 dark:text-white">The Mindful Path</h4>
+<p class="mt-2 text-sm text-gray-600 dark:text-gray-400 flex-grow">Explore mindfulness techniques and practices for daily life.</p>
+<button class="mt-6 w-full bg-primary/20 dark:bg-primary/30 text-primary font-bold text-sm py-2.5 px-4 rounded-lg hover:bg-primary/30 dark:hover:bg-primary/40 transition-colors">Listen on Spotify</button>
+</div>
+</div>
+<div class="bg-white dark:bg-background-dark/50 rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow duration-300 border border-gray-200 dark:border-gray-800 flex flex-col">
+<div class="h-48 bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBih9mOVX936OsSU8_n2b5vwFn_cB_7-_lTu8ECpmO44LGLn8GSSWqAe6jFzM2PcESMYve3-c84e1cB_oJ4SVwFMf1nRuacKee0JfsHtij2oM5QzBbGtHNTwo-MLeHE-BFUdHwyzHkenDdKsxFFXrESagUU5tkot2dFVq6PowVkbeHhzU-tjUbSqkAjZXDDI344TO8KUOdTT5Ehpwv_sbHY9jyM0-boF30oT_Q3bZaC9Od-fBblf6ncyeHe75OjGbGscrtRoeziBtY");'></div>
+<div class="p-6 flex-grow flex flex-col">
+<h4 class="font-bold text-lg text-gray-900 dark:text-white">Inner Peace Now</h4>
+<p class="mt-2 text-sm text-gray-600 dark:text-gray-400 flex-grow">Discover strategies for cultivating inner peace and managing stress.</p>
+<button class="mt-6 w-full bg-primary/20 dark:bg-primary/30 text-primary font-bold text-sm py-2.5 px-4 rounded-lg hover:bg-primary/30 dark:hover:bg-primary/40 transition-colors">Listen on Spotify</button>
+</div>
+</div>
+<div class="bg-white dark:bg-background-dark/50 rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow duration-300 border border-gray-200 dark:border-gray-800 flex flex-col">
+<div class="h-48 bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBM5WiDCulIC9usBE3ex9QJqrRHvEhVrm8aEGx8OLwdI_uZHGAUDEm02K2R4-KgDlEwjMgJqL5twAYxOQs1K2OS4eLRFLx5Z4Z6uFRTnHihypy1jViNhwcbXqUIKoHaWFIOMv1npfmDKEStELssA9TnVeZQh5HJYDTXhzUhxrYg8SnKs-m7LiAUhbs1W1I-YNXxh8diaoCl5fNghaxtV5hhhzAiX35iNHWiRvFEKzlj7VZRPLs2HxyxQHBarlZncV2Zs6Bv7NderEw");'></div>
+<div class="p-6 flex-grow flex flex-col">
+<h4 class="font-bold text-lg text-gray-900 dark:text-white">The Growth Mindset</h4>
+<p class="mt-2 text-sm text-gray-600 dark:text-gray-400 flex-grow">Learn how to develop a growth mindset and overcome challenges.</p>
+<button class="mt-6 w-full bg-primary/20 dark:bg-primary/30 text-primary font-bold text-sm py-2.5 px-4 rounded-lg hover:bg-primary/30 dark:hover:bg-primary/40 transition-colors">Listen on Spotify</button>
+</div>
+</div>
+</div>
+<div class="mt-12 text-center">
+<button class="bg-primary text-white font-bold text-base py-3 px-8 rounded-full hover:opacity-90 transition-opacity">View All Podcasts</button>
+</div>
+</section>
+<section class="mb-20">
+<div class="flex items-center gap-4 mb-8">
+<span class="material-symbols-outlined text-primary text-4xl">play_circle</span>
+<h3 class="text-3xl font-bold text-gray-900 dark:text-white">Videos</h3>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="bg-white dark:bg-background-dark/50 rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow duration-300 border border-gray-200 dark:border-gray-800 flex flex-col">
+<div class="h-48 bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDmDFSGwlSUtYgIgJtRoGWiKM8MBLk0UvAzBcX_-4rnNE6emlnDET3JxGCizmlN_DpK8NbFWnomrfr9A901tV5fFLcBj-lxCf_bJsw_0nxKme4o0sR6TfkdH-Ok3NsTs83BIwmPhcLOjjP-0qC8bodtxVQpakB1UtHCuNQVOsaRIynGlypuf_MRptv8rVpXJIA9mWERDlo-WmHdiFTxNqlJqoahGtM9KyDsuzxCCA6Su0EPHYED9u_FX-UaV3pZPG39ZcxitNcagQQ");'></div>
+<div class="p-6 flex-grow flex flex-col">
+<h4 class="font-bold text-lg text-gray-900 dark:text-white">Mindfulness Meditation for Beginners</h4>
+<p class="mt-2 text-sm text-gray-600 dark:text-gray-400 flex-grow">A guided meditation to help you start your mindfulness journey.</p>
+<button class="mt-6 w-full bg-primary/20 dark:bg-primary/30 text-primary font-bold text-sm py-2.5 px-4 rounded-lg hover:bg-primary/30 dark:hover:bg-primary/40 transition-colors">Watch on YouTube</button>
+</div>
+</div>
+<div class="bg-white dark:bg-background-dark/50 rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow duration-300 border border-gray-200 dark:border-gray-800 flex flex-col">
+<div class="h-48 bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuATT22FONj1i4soykFtZ1Wf1roSWeFBIbJslKXnrc8gy21igyVFT_BeAPr1Fn8oHkg5o8c7neFD4HWpX1NwfKGI6N_uyiwHbQfb_uHJa0_c6PRYH4zGD-69YNMoCrbjNdxAX6GWdQ-zGnwYWk2GE2uH22A8l4q50yRyeIESIjVSFVVBJhd24daKr0lrN9biEQ1YjGTWeCcLZ2MqaahihwYB-anYu_iQK74FiBKdMZktWSV7wjcitmNi5aCMzQwGx55jqIGH-PyvVd0");'></div>
+<div class="p-6 flex-grow flex flex-col">
+<h4 class="font-bold text-lg text-gray-900 dark:text-white">Overcoming Anxiety</h4>
+<p class="mt-2 text-sm text-gray-600 dark:text-gray-400 flex-grow">Strategies for managing and overcoming anxiety in daily life.</p>
+<button class="mt-6 w-full bg-primary/20 dark:bg-primary/30 text-primary font-bold text-sm py-2.5 px-4 rounded-lg hover:bg-primary/30 dark:hover:bg-primary/40 transition-colors">Watch on YouTube</button>
+</div>
+</div>
+<div class="bg-white dark:bg-background-dark/50 rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow duration-300 border border-gray-200 dark:border-gray-800 flex flex-col">
+<div class="h-48 bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA48Yg8dRdA9jAoj3n4wSRVo4JidPxbzDyctZp6-7VXWwq_mQQR0otB_IcWZCfbFi2TPtmHZqhzxDbVv10D9roeIrN10rJkOggzyreirUBukxsQQvEHwpgn1qSz2lEvoblJvO-bJKJtRhqhYPl8VEduXBxAPDY0RDt-zxA0wTm-Z6JRowZAYHfb937aLTdP9Jv1i-0Pv59g9cYGspkO3ZPbUl0RfvvCV-9fIqPUyLaZoiWnMPiXYtm-XDGqPq2YK3Nxn2cSdAFgpZY");'></div>
+<div class="p-6 flex-grow flex flex-col">
+<h4 class="font-bold text-lg text-gray-900 dark:text-white">Building Resilience</h4>
+<p class="mt-2 text-sm text-gray-600 dark:text-gray-400 flex-grow">Learn how to build resilience and bounce back from setbacks.</p>
+<button class="mt-6 w-full bg-primary/20 dark:bg-primary/30 text-primary font-bold text-sm py-2.5 px-4 rounded-lg hover:bg-primary/30 dark:hover:bg-primary/40 transition-colors">Watch on YouTube</button>
+</div>
+</div>
+</div>
+<div class="mt-12 text-center">
+<button class="bg-primary text-white font-bold text-base py-3 px-8 rounded-full hover:opacity-90 transition-opacity">View All Videos</button>
+</div>
+</section>
+<section>
+<div class="flex items-center gap-4 mb-8">
+<span class="material-symbols-outlined text-primary text-4xl">article</span>
+<h3 class="text-3xl font-bold text-gray-900 dark:text-white">Articles &amp; Blogs</h3>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="bg-white dark:bg-background-dark/50 rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow duration-300 border border-gray-200 dark:border-gray-800 flex flex-col">
+<div class="h-48 bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC2A2RJyM05fivzQ2pvR6iuNo4vh_EgoMPHGDPmIMMo46f04juERPMS-KFk97Ws2_M6Y-QtZOUpG40cZHIylDrhxX35YNyqgKfGC-wHUkjrB7q4SMZFvDAT1QVQ-rnlM9CFNvft7aYX6qP4iS1YOr7W1hVojUl8x0BksYvf1nps_ATzLVCnwKjbj7w0pmbmp6Ow9k1xPEBJAA98Gr-7Hd55kSqRZTowQ9RO3vEd2Bewf5kipkaKiYr6154YZnxhmkgJ4EgnL9YR9ro");'></div>
+<div class="p-6 flex-grow flex flex-col">
+<h4 class="font-bold text-lg text-gray-900 dark:text-white">The Power of Positive Thinking</h4>
+<p class="mt-2 text-sm text-gray-600 dark:text-gray-400 flex-grow">Explore the benefits of positive thinking and how to cultivate a positive mindset.</p>
+<button class="mt-6 w-full bg-primary/20 dark:bg-primary/30 text-primary font-bold text-sm py-2.5 px-4 rounded-lg hover:bg-primary/30 dark:hover:bg-primary/40 transition-colors">Read More</button>
+</div>
+</div>
+<div class="bg-white dark:bg-background-dark/50 rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow duration-300 border border-gray-200 dark:border-gray-800 flex flex-col">
+<div class="h-48 bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuASR4oea5OeVs1gcSjvkIneGlGl9uODnz6iWwJeyctGuRfDjWlZ0WJ8umEtHGPdJEtM7CEeeT7aAxX8uZrBNJw5m6IBRdffyIsqKa1UoJqdrOnZFjePdMCYeNlUD3of4zmzpcl0ZcPCh3GZwg8KHi90ukDi7jvkWcxU5czMU29MZJzrhYXVF6Fq75B538V30xZJSB3fIsYf4jtMC-p4ivw1OZVWDm4MDkeZFH-cm_44IrOSthKy1XvupS9b_qAYaIS2NU3VurAOLnA");'></div>
+<div class="p-6 flex-grow flex flex-col">
+<h4 class="font-bold text-lg text-gray-900 dark:text-white">Managing Stress Effectively</h4>
+<p class="mt-2 text-sm text-gray-600 dark:text-gray-400 flex-grow">Practical tips and techniques for managing stress and improving well-being.</p>
+<button class="mt-6 w-full bg-primary/20 dark:bg-primary/30 text-primary font-bold text-sm py-2.5 px-4 rounded-lg hover:bg-primary/30 dark:hover:bg-primary/40 transition-colors">Read More</button>
+</div>
+</div>
+<div class="bg-white dark:bg-background-dark/50 rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow duration-300 border border-gray-200 dark:border-gray-800 flex flex-col">
+<div class="h-48 bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBHW3mv-IR1fxIR_C6O-6Ry48Ls2kjuOK4ga9IZ3bchuFfYzS6rsTg7vfqUrdLaWv05gx9D7ACIxdJQG58_s8xcBLbmcdgZ4BjBsQ6tf1kWVv_RVNrZpFPXDQTFMAjPpWC7I4aN-8mfqYGaQ69d7Y8WJRXAw9nOZwSvyLAYR3U2EndAEa8nxyeDbZj2avUa8_DGkARDbiLcJ6hTJjU8pOS8-yB7eL64GJVw7CsTgKRqB4rdzOWPrqT6CqNBtRAjOoXRcFkL80wF9rI");'></div>
+<div class="p-6 flex-grow flex flex-col">
+<h4 class="font-bold text-lg text-gray-900 dark:text-white">The Science of Happiness</h4>
+<p class="mt-2 text-sm text-gray-600 dark:text-gray-400 flex-grow">Discover the science behind happiness and how to increase your happiness levels.</p>
+<button class="mt-6 w-full bg-primary/20 dark:bg-primary/30 text-primary font-bold text-sm py-2.5 px-4 rounded-lg hover:bg-primary/30 dark:hover:bg-primary/40 transition-colors">Read More</button>
+</div>
+</div>
+</div>
+<div class="mt-12 text-center">
+<button class="bg-primary text-white font-bold text-base py-3 px-8 rounded-full hover:opacity-90 transition-opacity">View All Articles</button>
+</div>
+</section>
+</main>
+<footer class="bg-white/50 dark:bg-background-dark/30 border-t border-gray-200 dark:border-gray-800">
+<div class="container mx-auto px-6 lg:px-8 py-8">
+<div class="text-center">
+<p class="text-sm text-gray-500 dark:text-gray-500">© 2024 MindfulU. All rights reserved.</p>
+</div>
+</div>
+</footer>
+</div>
+
+</body></html>
